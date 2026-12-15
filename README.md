@@ -6,7 +6,7 @@ I bridge **business strategy**, **user-centered design**, and **technical implem
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | What It Does | Focus & Stack |
 | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ I bridge **business strategy**, **user-centered design**, and **technical implem
 
 ---
 
-### 🛠️ Skills & Tools
+### Skills & Tools
 
 * **Product & Business:** Business Model Canvas (BMC), Business Plan (BPC), Market Sizing (TAM/SAM/SOM), System Analysis, Odoo ERP
 * **Design & Prototyping:** Figma, Canva, Wireframing, User Flows, Spatial UI, Brand Identity
@@ -27,7 +27,7 @@ I bridge **business strategy**, **user-centered design**, and **technical implem
 
 ---
 
-### 🏆 Highlights & Certifications
+### Highlights & Certifications
 
 * **Semifinalist** – The Great Beyond Business Plan Competition 2026 *(Himagi Universitas Padjadjaran)*
 * **Certified Associate – Big Data Analyst** *(SOLUSI247)*
@@ -36,7 +36,7 @@ I bridge **business strategy**, **user-centered design**, and **technical implem
 
 ---
 
-### 📫 Get in Touch
+### Get in Touch
 
 * **LinkedIn:** [linkedin.com/in/cindyamelia-id](https://www.linkedin.com/in/cindyamelia-id)
 * **Email:** cindy13amelia@gmail.com
